@@ -1,0 +1,13 @@
+{
+  "name": "nitidarpana",
+  "version": "1.0.0",
+  "description": "Nitidarpana - Your Vernacular Scheme Companion (front end + dependency-free Node back end)",
+  "private": true,
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test backend/server.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}

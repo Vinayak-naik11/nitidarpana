@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nitidarpana – Your Vernacular Scheme Companion</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top" aria-label="Nitidarpana home"><img src="assets/img1.webp" alt="" width="42" height="42">Nitidarpana</a>
+<nav class="links" aria-label="Main"><a href="#domains">Domains</a><a href="#finder">Scheme Finder</a><a href="#policies">Policy Database</a><a href="#checklist">Checklist</a><a href="#assistant">Assistant</a><a href="#safety">Fraud Safety</a><a href="#about">About</a></nav>
+<select id="lang" class="lang" aria-label="Choose language"></select>
+<button id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+</div>
+<nav id="drawer" aria-label="Mobile menu"><a href="#domains">🧭 Domains</a><a href="#finder">🔍 Scheme Finder &amp; Eligibility</a><a href="#policies">📚 Policy Database</a><a href="#checklist">📋 Document Checklist</a><a href="#assistant">🎙️ Ask Nithi Saathi</a><a href="#safety">🛡️ Fraud Safety</a><a href="#about">ℹ️ About</a></nav>
+</header>
+
+<main id="top">
+<section class="hero" data-v="home"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="wrap hero-grid"><div>
+<span class="pill">🇮🇳 Voice-first · 17 languages · Free</span>
+<h1>Nitidarpana</h1>
+<p class="tag" id="h-tag" data-notr>Find the right scheme. Check your eligibility. Apply with confidence.</p>
+<p class="sub">Your Vernacular Companion for Schemes, Scholarships, Jobs, Farming &amp; Rural Opportunities. Find the right government scheme, check eligibility, estimate your benefit, prepare documents and apply — in your own language.</p>
+<div class="cta"><a class="btn pri" href="#finder" id="h-b1" data-notr>🔍 Find My Scheme</a><a class="btn sec2" href="#assistant" id="h-b2" data-notr>🎙️ Ask in My Language</a></div>
+<div class="chips" aria-hidden="true"><span class="chip">🎓 Scholarships</span><span class="chip">💼 Jobs</span><span class="chip">🌾 Farming</span><span class="chip">🏡 Rural</span></div>
+</div>
+<figure class="hero-logo"><img src="assets/img2.webp" alt="Nitidarpana logo: education, jobs, farming and rural life inside one emblem" width="520" height="532"></figure>
+</div></section>
+
+<section class="sec" id="domains" data-v="home"><div class="wrap">
+<h2>Four ways we help</h2><p class="lead">Pick the area that matches your need. Each one starts with a few simple questions.</p>
+<div class="grid g4" id="doms">
+<article class="dom d-edu"><span class="ic" aria-hidden="true">🎓</span><h3>Education &amp; Scholarships</h3><p>Find scholarships, education support, fellowships, exam-preparation help and renewal guidance.</p><q>“Which scholarship can I get?”</q><button class="btn" data-go="edu">Explore →</button></article>
+<article class="dom d-job"><span class="ic" aria-hidden="true">💼</span><h3>Jobs &amp; Employment</h3><p>Discover jobs, skill training, apprenticeships, internships and self-employment support.</p><q>“Which job or skill program suits me?”</q><button class="btn" data-go="job">Explore →</button></article>
+<article class="dom d-agr"><span class="ic" aria-hidden="true">🌾</span><h3>Agriculture &amp; Farming</h3><p>Check farmer schemes, crop insurance, subsidies, livestock support, equipment support and more.</p><q>“Which farmer scheme suits my land?”</q><button class="btn" data-go="agr">Explore →</button></article>
+<article class="dom d-rur"><span class="ic" aria-hidden="true">🏡</span><h3>Rural Development</h3><p>Explore housing, pensions, sanitation, water, livelihood, women’s groups and village schemes.</p><q>“Am I eligible for rural housing support?”</q><button class="btn" data-go="rur">Explore →</button></article>
+<article class="dom d-rur"><span class="ic" aria-hidden="true">🩺</span><h3>Healthcare</h3><p>Check health insurance, maternity support, free medicines, vaccination and tele-consultation.</p><q>“Is my family covered for hospital care?”</q><button class="btn" data-go="hlt">Explore →</button></article>
+</div></div></section>
+
+<section class="sec" data-v="home" style="background:var(--blue)"><div class="wrap">
+<h2>How it works</h2><p class="lead">Four short steps, from confusion to confidence.</p>
+<div class="steps">
+<div class="step"><span aria-hidden="true">🗣️</span><b>1</b><strong>Choose your language</strong></div>
+<div class="step"><span aria-hidden="true">🙋</span><b>2</b><strong>Tell us about yourself</strong></div>
+<div class="step"><span aria-hidden="true">💰</span><b>3</b><strong>See matching schemes &amp; benefits</strong></div>
+<div class="step"><span aria-hidden="true">📄</span><b>4</b><strong>Get documents &amp; steps</strong></div>
+</div></div></section>
+
+<section class="sec" id="finder" data-v="finder"><div class="wrap">
+<h2>Scheme Finder &amp; Eligibility Simulator</h2><p class="lead">Answer a few questions. We never ask for Aadhaar numbers, OTPs or bank details.</p>
+<div class="sim">
+<div class="tabs" role="tablist" id="tabs"></div>
+<form class="form" id="form" onsubmit="return false"></form>
+<div class="row" style="margin-top:18px"><button class="btn pri" id="go">✅ Check my eligibility</button></div>
+<div id="res" aria-live="polite"></div>
+</div></div></section>
+
+<section class="sec" data-v="home" style="background:var(--green)"><div class="wrap">
+<h2>Featured schemes</h2><p class="lead">A sample of central schemes across all five domains. Sample summaries — always confirm on the official site.</p>
+<div class="grid g3" id="feat"></div>
+</div></section>
+
+<section class="sec" id="policies" data-v="policies"><div class="wrap">
+<h2>Policy Database <small style="font-size:.5em;font-weight:600;color:var(--muted)">Batch 1: Centre + South India</small></h2>
+<p class="lead">Eligibility triggers, benefits, budget notes and official portals for each scheme. Anything marked [Verify…] is not confirmed — check the official notification before relying on it.</p>
+<div class="pdb-f"><select id="pj" aria-label="Jurisdiction"></select><select id="pd" aria-label="Domain"></select><input class="txt" id="pq" type="search" placeholder="Search scheme, benefit, trigger…" aria-label="Search schemes"></div>
+<p class="pdb-n" id="pc" aria-live="polite"></p>
+<div class="grid g3" id="pl"></div>
+</div></section>
+
+<section class="sec" id="checklist" data-v="checklist"><div class="wrap">
+<h2>Your document checklist</h2><p class="lead">Run the simulator first — your personal checklist appears here. Tick items as you collect them.</p>
+<div class="card"><div class="bar" aria-hidden="true"><i id="pbar"></i></div><div class="meta" id="pmeta">No schemes checked yet.</div>
+<ul class="ck" id="ck"></ul>
+<div class="row"><button class="btn ind" id="listen">🔊 Listen</button><a class="btn sec2" id="wa" href="#checklist" target="_blank" rel="noopener">💬 Share on WhatsApp</a><button class="btn sec2" onclick="print()">⬇️ Save as PDF</button></div></div>
+</div></section>
+
+<section class="sec" id="assistant" data-v="assistant" style="background:var(--yellow)"><div class="wrap">
+<h2>Nithi Saathi — your assistant</h2><p class="lead">Type or tap the mic and speak. Demo assistant with simple answers; it never asks for OTPs, PINs or bank details.</p>
+<div class="chat"><div id="log" role="log" aria-live="polite"></div>
+<div class="cin"><input id="q" placeholder="Ask: farmer scheme, scholarship, housing…" aria-label="Your question"><button id="mic" aria-label="Speak">🎤</button><button id="send" aria-label="Send">➤</button></div></div>
+</div></section>
+
+<section class="sec" id="safety" data-v="safety"><div class="wrap"><div class="safe">
+<h2>🛡️ Only trust official sources</h2>
+<p>Nitidarpana never asks for money to get a government benefit.</p>
+<ul><li>Government schemes do not require payment to unofficial agents.</li><li>Never share your OTP, password, UPI PIN or bank credentials.</li><li>Check the website ends with <b>.gov.in</b> or <b>.nic.in</b> before uploading documents.</li><li>Don’t trust WhatsApp forwards. Don’t pay commission for “guaranteed approval”.</li><li>Report fraud at <b>cybercrime.gov.in</b> or call <b>1930</b>.</li></ul>
+<a class="btn" href="https://cybercrime.gov.in" target="_blank" rel="noopener">🚩 Report suspicious scheme</a>
+</div></div></section>
+
+<section class="sec" id="about" data-v="about"><div class="wrap">
+<h2>About Nitidarpana</h2>
+<p class="lead">Built for a buildathon to turn complicated government information into a simple, trusted, vernacular journey — from confusion to confident action. It complements official systems like the National Scholarship Portal with personalised guidance, benefit estimates, document preparation and fraud safety.</p>
+<div class="note"><b>Disclaimer:</b> Nitidarpana is an independent buildathon prototype. It is not an official government website and does not guarantee approval, financial benefit, employment, admission, insurance coverage or any government decision. Verify all eligibility rules, benefits, deadlines and procedures with the concerned official department or portal before applying.</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="grid g4"><div><img class="flogo" src="assets/img1.webp" alt="" width="64" height="66"><h4>Nitidarpana</h4>Understand. Check. Apply. Benefit.<br><span class="badge" style="margin-top:8px">🏆 Made for Buildathon</span></div>
+<div><h4>Domains</h4><a href="#finder" data-go="edu">Education &amp; Scholarships</a><a href="#finder" data-go="job">Jobs &amp; Employment</a><a href="#finder" data-go="agr">Agriculture &amp; Farming</a><a href="#finder" data-go="rur">Rural Development</a><a href="#finder" data-go="hlt">Healthcare</a></div>
+<div><h4>Trust</h4><a href="#safety">Fraud awareness</a><a href="#about">Disclaimer</a><a href="#about">Privacy: no Aadhaar, OTP or bank data stored</a></div>
+<div><h4>Official sources</h4><a href="https://scholarships.gov.in" target="_blank" rel="noopener">scholarships.gov.in</a><a href="https://pmkisan.gov.in" target="_blank" rel="noopener">pmkisan.gov.in</a><a href="https://www.myscheme.gov.in" target="_blank" rel="noopener">myscheme.gov.in</a></div></div>
+<p class="meta">Independent citizen-support prototype. Information is sample data for demonstration — confirm with the concerned department.</p>
+</div></footer>
+
+<div id="prog" aria-hidden="true"></div>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div id="mbox" tabindex="-1"></div></div>
+<div class="dots" id="dots" aria-hidden="true"></div>
+<nav class="bn" aria-label="Bottom"><a href="#top"><span>🏠</span>Home</a><a href="#finder"><span>🔍</span>Find Scheme</a><a href="#assistant"><span>🎙️</span>Ask</a><a href="#checklist"><span>📋</span>Checklist</a><a href="#safety"><span>🛡️</span>Safety</a></nav>
+
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+<script src="js/modules.js"></script>
+</body>
+</html>
