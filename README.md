@@ -5,7 +5,7 @@ A scheme finder / eligibility simulator for India (education, jobs, farming, rur
 
 Built during a buildathon.
 
-**Live demo:** `https://<your-username>.github.io/nitidarpana/` (single-file version in `docs/index.html`, served with GitHub Pages)
+**Live demo:** `https://vinayaknaik11.github.io/nitidarpana/` (single-file version in `docs/index.html`, served with GitHub Pages)
 
 ```
 nitidarpana/
